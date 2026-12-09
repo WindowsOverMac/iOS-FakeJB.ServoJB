@@ -1,5 +1,4 @@
-Yes, i am aware shortcuts are broken.
-
+YEAAAHHH FIXED THEM
 
 # CURRENT TUTORIAL
 
@@ -11,4 +10,6 @@ Yes, i am aware shortcuts are broken.
 
 4: Extract the .zip
 
-Enjoy the fake FS, working shortcuts will be provided eventually.
+5: Download the Cydia Shortcut
+
+6: Add to Home Screen
