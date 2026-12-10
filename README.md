@@ -6,10 +6,10 @@ YEAAAHHH FIXED THEM
 
 2: Move the file to On My iPhone/ On My iPad
 
-3: Rename it to /.zip
+5: Extract the .zip
 
-4: Extract the .zip
+6: Move “/“ to On My iPhone/iPad
 
-5: Download the Cydia Shortcut
+7: Download the Cydia Shortcut
 
-6: Add to Home Screen
+8: Add to Home Screen
